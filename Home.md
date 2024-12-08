@@ -1,0 +1,1 @@
+olá pessoal, aqui postarei alguns códigos aleatórios, como também algumas estruturas e problemas clássicos (como contagem de inversões por exemplo)
